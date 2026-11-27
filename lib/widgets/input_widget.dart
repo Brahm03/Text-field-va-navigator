@@ -20,6 +20,7 @@ class InputWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return TextField(
+      maxLength: 1,
       controller: controller,
       style: GoogleFonts.gabarito(fontSize: 20),
       inputFormatters: [MaskInputFormatter(mask: formatlash)],
